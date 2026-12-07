@@ -11,7 +11,7 @@
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
 | GPT PLUS 官方直充月卡 | ¥125.00 | 官方代充 | 质保 30 天订阅，累计售出 16,000+ | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china) |
-| 🔥 GPT Plus 1 个月成品账号 | ¥73.00 | 自动发货 | 超级低价，质保全程订阅和封号 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china) |
+| 🔥 GPT Plus 1 个月成品账号 | ¥79.00 | 自动发货 | 超级低价，质保全程订阅和封号 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china) |
 | GPT GO 官方直充月卡 | ¥43.00 | 官方代充 | 真实付费开通，入门性价比 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/152?r=chatgpt-plus-china) |
 | ChatGPT 年 PLUS 会员官方代充 | ¥1308.00 | 官方代充 | 适合长期稳定使用 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
 | ChatGPT 5X 100 美刀官方充值 | ¥635.00 | 官方代充 | 高用量 Pro 5X 档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
@@ -26,7 +26,7 @@
 ## 成品号和官方直充怎么选？
 
 - **已有自己的老号、不想丢聊天记录**：选 **GPT Plus 官方直充（¥125）**，质保 30 天订阅。
-- **追求低价省事**：选 **GPT Plus 1 个月成品号（¥73）**，自动发货，质保全程订阅和封号。
+- **追求低价省事**：选 **GPT Plus 1 个月成品号（¥79）**，自动发货，质保全程订阅和封号。
 - **重度科研 / 编程用户**：直接上 **Pro 5X / 200 刀** 或搭配 **Codex 点数充值**。
 
 ## 售后与退款说明（开通不成功全额退款）
