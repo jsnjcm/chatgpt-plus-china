@@ -12,11 +12,11 @@
 | --- | --- | --- | --- | --- |
 | GPT PLUS 官方直充月卡 | ¥125.00 | 官方代充 | 质保 30 天订阅，累计售出 16,000+ | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china) |
 | 🔥 GPT Plus 1 个月成品账号 | ¥79.00 | 自动发货 | 超级低价，质保全程订阅和封号 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china) |
-| GPT GO 官方直充月卡 | ¥43.00 | 官方代充 | 真实付费开通，入门性价比 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/152?r=chatgpt-plus-china) |
-| ChatGPT 年 PLUS 会员官方代充 | ¥1308.00 | 官方代充 | 适合长期稳定使用 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
-| ChatGPT 5X 100 美刀官方充值 | ¥635.00 | 官方代充 | 高用量 Pro 5X 档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
-| ChatGPT 200 美刀官方充值 | ¥1020.00 | 官方代充 | 官方 Pro 200 刀档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china) |
-| ChatGPT 50X 500 美刀官方充值 | ¥3280.00 | 官方代充 | 最高配额档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
+| GPT GO 官方直充月卡 | ¥48.00 | 官方代充 | 真实付费开通，入门性价比 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/152?r=chatgpt-plus-china) |
+| ChatGPT 年 PLUS 会员官方代充 | ¥1353.00 | 官方代充 | 适合长期稳定使用 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
+| ChatGPT 5X 100 美刀官方充值 | ¥671.00 | 官方代充 | 高用量 Pro 5X 档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
+| ChatGPT 200 美刀官方充值 | ¥1089.00 | 官方代充 | 官方 Pro 200 刀档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china) |
+| ChatGPT 50X 500 美刀官方充值 | ¥3366.00 | 官方代充 | 最高配额档 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
 | ChatGPT Codex 点数充值 | ¥94.00 | 卡密自助 | 下单后卡密自助充值 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/510?r=chatgpt-plus-china) |
 | GPT 专属邮箱普号 | ¥25.00 | 自动发货 | 美国家宽注册，非日抛，质保首登 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | CodeX 实卡接码 | ¥15.00 | 自动发货 | 20–80 天有效（特殊商品：不保证 100% 成功，不退款） | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
