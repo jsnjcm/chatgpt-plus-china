@@ -8,7 +8,7 @@
 
 1. **Verified RMB Prices (2026-12-13)**:
    - GPT Plus 官方直充月卡 (`item/51`): `¥115.00` (30-day warranty, 16,000+ sold)
-   - GPT Plus 1 个月成品账号 (`item/84`): `¥67.00` (instant delivery, full-term subscription & ban warranty)
+   - GPT Plus 1 个月成品账号 (`item/84`): `¥77.00` (instant delivery, full-term subscription & ban warranty)
    - GPT Go 官方直充月卡 (`item/152`): `¥39.00`
    - ChatGPT 年付 Plus 官方代充 (`item/269`): `¥1236.00`
    - ChatGPT Pro 5X 100 美刀 (`item/267`): `¥616.00`
