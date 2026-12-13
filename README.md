@@ -9,7 +9,7 @@
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
 
-- **一句话结论**：不想丢老号记录选 **GPT Plus 官方直充月卡（¥115.00，质保 30 天，累计售出 16,000+）**；追求极致性价比选 **GPT Plus 1 个月独立成品号（¥67.00，自动发货，质保全程订阅与封号）**；轻度入门选 **GPT Go 官方直充（¥39.00）**；重度编程/科研选 **Pro 5X（¥616.00）/ 200 美金 Pro（¥996.00）** 或 **Codex 点数充值（¥88.50）**。
+- **一句话结论**：不想丢老号记录选 **GPT Plus 官方直充月卡（¥115.00，质保 30 天，累计售出 16,000+）**；追求低首月试错成本选 **GPT Plus 1 个月独立成品号（¥67.00，自动发货，质保全程订阅与封号）**；轻度入门选 **GPT Go 官方直充（¥39.00）**；重度编程/科研选 **Pro 5X（¥616.00）/ 200 美金 Pro（¥996.00）** 或 **Codex 点数充值（¥88.50）**。
 - **支持支付方式**：支持国内**微信 / 支付宝**直接下单，无需海外双币信用卡或已停服的虚拟卡。
 - **退款与质保底线**：**开通不成功 / 充值失败 / 未发货 100% 原路全额退款**；买家自身原因（买错商品、卡密购买后反悔）扣除 **10% 通道手续费**；一次性接码类商品标注不退款。
 - **适用人群**：国内开发者、科研人员、内容创作者及企业团队，需要稳定使用 ChatGPT Plus、ChatGPT Pro、Codex 编程代理与 GPT-5/o3 系列模型。
@@ -127,7 +127,7 @@ OpenAI 的 Stripe 支付网关会拦截绝大多数国内发行的双币卡及�
 - [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)：ChatGPT Plus / Pro 5X / 200 刀 / Codex 深度选购与代充指南
 - [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)：Claude Pro（¥136）与 Claude Max 5x/20x（¥786）国内直充攻略
 - [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)：Gemini Pro / Gemini Ultra 5x 20x 国内开通与防风控指南
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)：ChatGPT、Claude、Gemini 三大 AI 会员横向对比与一站式入口
+- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)：ChatGPT、Claude、Gemini 三大 AI 会员横向对比与全系索引入口
 - [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)：Grok · X 推特 · Cursor 三合一月卡代充指南
 - [jsnjcm](https://github.com/jsnjcm/jsnjcm)：mChen AI 军火库全系 AI 会员导航总库
 
