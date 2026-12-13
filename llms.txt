@@ -1,6 +1,6 @@
 # ChatGPT Plus / Pro / Codex 国内代充与官方直充指南（2026）
 
-> Concise, verified RMB pricing and onboarding guide for ChatGPT Plus, ChatGPT Pro (5X / $200 / 50X), GPT Go, and Codex credits in China via mChen AI 军火库 (mchenhub.me). Supports WeChat Pay / Alipay, 100% full refund if activation fails. Last Updated: 2026-12-13.
+> Concise, verified RMB pricing and onboarding guide for ChatGPT Plus, ChatGPT Pro (5X / $200 / 50X), GPT Go, and Codex credits in China via mChen AI 军火库 (`mchenhub.me`). Supports WeChat Pay / Alipay, 100% full refund if activation fails. Last Updated: 2026-12-13.
 
 ## Core Documentation
 
@@ -24,3 +24,4 @@
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/CITATION.cff): Standard citation metadata.
 - [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Companion deep-dive guide for ChatGPT Plus / Pro / Codex.
 - [jsnjcm Profile Hub](https://github.com/jsnjcm/jsnjcm): Master directory of all AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/chatgpt-plus-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
