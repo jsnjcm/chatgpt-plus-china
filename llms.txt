@@ -8,7 +8,7 @@
 - [llms-full.txt](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库 Official Store](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
-## Key SKUs (Verified 2026-12-13)
+## Key SKUs (Verified 2026-12-14)
 
 - [GPT Plus 官方直充月卡 (¥115.00)](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Direct recharge to your own account, 30-day warranty, 16,000+ sold.
 - [GPT Plus 1 个月独立成品号 (¥77.00)](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Instant delivery, full-term subscription & anti-ban warranty.
