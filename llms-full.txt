@@ -157,7 +157,7 @@ OpenAI 的 Stripe 支付网关会拦截绝大多数国内发行的双币卡及�
 - **OpenAI 官方定价与权益基准**：[OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)
 - **OpenAI 账号、登录与账单支持**：[OpenAI 官方帮助中心（help.openai.com）](https://help.openai.com/)
 - **OpenAI 实时服务与支付网关状态**：[OpenAI 系统状态监控（status.openai.com）](https://status.openai.com/)
-- **实时库存、自助提卡与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、自助提卡与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）

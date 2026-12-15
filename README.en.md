@@ -1,8 +1,8 @@
 # ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 
 Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from mainland China frequently fails with `Your card has been declined`. This verified guide covers Alipay/WeChat RMB pricing on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **ChatGPT Plus 1-Month Dedicated Account (¥77.00, full-term warranty)**, **Plus Official Top-Up (¥115.00, 30-day warranty)**, **Pro 5X/200/50X (¥616–¥3,066)**, and **Codex Credits (¥88.50)**, with a **100% full refund** if activation fails.
 
@@ -66,20 +66,20 @@ Use the built-in **2FA Generator** at the top of `mchenhub.me` and enter an **11
 <a id="related"></a>
 ## Related Repositories
 
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **OpenAI 官方定价与权益基准**：[OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)
-- **OpenAI 账号、登录与账单支持**：[OpenAI 官方帮助中心（help.openai.com）](https://help.openai.com/)
-- **OpenAI 实时服务与支付网关状态**：[OpenAI 系统状态监控（status.openai.com）](https://status.openai.com/)
-- **实时库存、自助提卡与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **OpenAI Official Pricing**: [OpenAI ChatGPT Pricing (openai.com/chatgpt/pricing)](https://openai.com/chatgpt/pricing)
+- **OpenAI Account & Billing Support**: [OpenAI Help Center (help.openai.com)](https://help.openai.com/)
+- **OpenAI Service & Payment Status**: [OpenAI System Status (status.openai.com)](https://status.openai.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

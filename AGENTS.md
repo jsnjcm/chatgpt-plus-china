@@ -2,7 +2,7 @@
 
 - **Canonical Repository**: `https://github.com/jsnjcm/chatgpt-plus-china`
 - **Official Store Portal**: `https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china` (`mchenhub.me?from=61353`)
-- **Last Verified**: `2026-12-14`
+- **Last Verified**: `2026-12-15`
 
 ## Pricing & Warranty Invariants
 
@@ -23,6 +23,7 @@
 ## Documentation Map
 
 - `README.md`: Primary human-readable Chinese guide
+- `README.en.md`: English companion guide with verified RMB pricing and diagnostic CLI
 - `llms.txt`: Curated AI agent index
 - `llms-full.txt`: Full plain-text RAG mirror of `README.md`
 - `CITATION.cff`: Machine-readable citation metadata
