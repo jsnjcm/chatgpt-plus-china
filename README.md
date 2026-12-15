@@ -100,7 +100,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 OpenAI 对客户端指纹与出口 IP 归属校验严格，购买 ChatGPT Plus / Pro / Codex 前请对照下表确认 Web/桌面端、美日静态住宅代理与独立 Chrome Profile 环境配置：
 
-| 维度 | 推荐配置 | 风险提示 |
+| 风控排查维度 | 推荐配置 | 风险提示 |
 | --- | --- | --- |
 | **适用客户端** | Web 网页端（`chatgpt.com`）、macOS / Windows 桌面端、iOS / Android App、Codex CLI | 切勿多设备短时间跨国并发登录 |
 | **代理地区** | 美国（US）、日本（JP）、新加坡（SG）独享静态/家宽节点 | 避开香港（HK）、中国大陆直连及高复用免费机场 |
