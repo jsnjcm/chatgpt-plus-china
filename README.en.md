@@ -1,7 +1,7 @@
 # ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 
 Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from mainland China frequently fails with `Your card has been declined`. This verified guide covers Alipay/WeChat RMB pricing on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **ChatGPT Plus 1-Month Dedicated Account (¥77.00, full-term warranty)**, **Plus Official Top-Up (¥115.00, 30-day warranty)**, **Pro 5X/200/50X (¥616–¥3,066)**, and **Codex Credits (¥88.50)**, with a **100% full refund** if activation fails.
@@ -40,6 +40,32 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **ChatGPT Plus (Official $20/mo, ~¥145/mo)**: Dedicated account at **¥77.00** saves ~47%; official top-up to your own account is **¥115.00**.
 - **ChatGPT Pro (Official $200/mo, ~¥1,450/mo)**: Official Pro $200 top-up at **¥996.00** saves ~31% compared with direct USD billing.
+
+<a id="comparison"></a>
+## ChatGPT Official Top-Up (¥115) vs Dedicated Account (¥77) vs Pro & Codex
+
+Keep your existing OpenAI workspace and chat history with **GPT Plus Official Top-Up (¥115.00/mo, 30-day warranty)**, or choose the **GPT Plus 1-Month Dedicated Account (¥77.00, full-term anti-ban warranty)** for the lowest monthly entry. Heavy coding and reasoning workflows step up to **ChatGPT Pro 5X (¥616.00)**, **Pro $200 (¥996.00)**, or **Codex Credits (¥88.50)**.
+
+| Option / Tier | Reference Price | Delivery & Ownership | Warranty Boundary | Best Fit |
+| --- | --- | --- | --- | --- |
+| **GPT Go Official Top-Up** | ¥39.00 / mo | Official top-up to your account | 100% refund on activation failure | Light daily Q&A on an authentic paid tier |
+| **GPT Plus Dedicated Account** | ¥77.00 / mo | Auto-delivered standalone account | Full-term subscription & anti-ban warranty | Lowest Plus price without binding cards |
+| **GPT Plus Official Top-Up** | ¥115.00 / mo | Official recharge to your own account | 30-day subscription warranty | Preserving existing projects & chat history |
+| **ChatGPT Plus Annual Top-Up** | ¥1,236.00 / yr | Official 12-month recharge (~¥103/mo) | 100% refund on activation failure | Long-term Plus users avoiding monthly renewals |
+| **ChatGPT Pro (5X / $200 / 50X)** | ¥616 / ¥996 / ¥3,066 | Official recharge to your own account | 100% refund on activation failure | Deep reasoning, long context & heavy concurrency |
+| **ChatGPT Codex Credits** | ¥88.50 | Auto-delivered CDK self-redemption | 100% refund if key redemption fails | Terminal coding agent workflows (Codex CLI) |
+
+<a id="compatibility"></a>
+## ChatGPT Network & Client Compatibility Matrix
+
+OpenAI enforces strict IP geolocation and client-fingerprint checks across web, desktop, mobile, and Codex CLI sessions. Configure an isolated browser profile and static residential exit before redeeming credentials or logging in with the in-site **2FA Generator**.
+
+| Product / Tier | Supported Clients & Surfaces | Recommended Proxy & Environment | Key Operational Boundary |
+| --- | --- | --- | --- |
+| **GPT Plus (¥77 Account / ¥115 Top-Up)** | `chatgpt.com` Web, macOS/Windows desktop, iOS/Android App | Dedicated US/JP/SG static residential IP (Global mode) + isolated Chrome profile | Retrieve 6-digit codes via `mchenhub.me` 2FA Generator; avoid concurrent multi-country logins |
+| **ChatGPT Pro (¥616 / ¥996 / ¥3,066)** | Web workspace, desktop apps, high-concurrency engineering sessions | Fixed US/JP residential exit (`loc=US` or `loc=JP`, `warp=off`) | Official recharge to personal account; never use HK/CN nodes or free rotating proxies |
+| **Codex Credits (¥88.50) & SMS (¥14.20)** | Codex CLI terminal agent, OpenAI physical SIM phone verification | Match CLI proxy (`HTTP_PROXY`/`HTTPS_PROXY`) to browser exit | Pair with ¥13.00 US residential starter email for isolated agent testing |
+| **GPT Go Official Top-Up (¥39.00)** | Web & mobile light daily workflows | Clean static overseas IP covering `openai.com` & `auth.openai.com` | Rule-mode DNS leaks frequently trigger `403` or model downgrade |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
