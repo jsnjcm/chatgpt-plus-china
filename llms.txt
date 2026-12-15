@@ -2,11 +2,11 @@
 
 > 国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥3,066）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。
 
-- Language: zh-CN
+- Languages: zh-CN (README.md), en (README.en.md)
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-china
 - Policy: Official recharge, instant-delivery accounts, and Codex keys; 100% full refund if activation fails (item/220 SMS non-refundable).
-- Last Updated: 2026-12-15T14:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
+- Last Updated: 2026-12-15T19:55:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T11:55:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -16,7 +16,7 @@
 - [llms-full.txt](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库 Official Store](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
-## Key SKUs (Verified 2026-12-14)
+## Key SKUs (Verified 2026-12-15)
 
 - [GPT Plus 官方直充月卡 (¥115.00)](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Direct recharge to your own account, 30-day warranty, 16,000+ sold.
 - [GPT Plus 1 个月独立成品号 (¥77.00)](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Instant delivery, full-term subscription & anti-ban warranty.

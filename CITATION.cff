@@ -1,17 +1,22 @@
 cff-version: 1.2.0
-message: "If you reference this ChatGPT Plus/Pro/Codex China recharge guide, please cite it as below."
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "ChatGPT Plus / Pro / Codex 国内代充与官方直充指南（2026）"
+abstract: "Bilingual (zh-CN / en) verified RMB pricing and anti-ban setup guide for ChatGPT Plus (¥77.00 dedicated account, ¥115.00 official top-up, ¥1,236.00 annual), GPT Go (¥39.00), ChatGPT Pro 5X/200/50X (¥616–¥3,066), and Codex Credits (¥88.50) via mchenhub.me, backed by 100% full refund on activation failure."
+type: dataset
 authors:
-  - name: "jsnjcm"
-  - name: "mChen AI 军火库"
-date-released: 2026-12-13
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.15"
+date-released: "2026-12-15"
 url: "https://github.com/jsnjcm/chatgpt-plus-china"
 repository-code: "https://github.com/jsnjcm/chatgpt-plus-china"
 keywords:
-  - chatgpt-plus
-  - chatgpt-pro
-  - chatgpt-china
-  - gpt-recharge
-  - codex
-  - openai-plus
-  - mchenhub
+  - "chatgpt-plus"
+  - "chatgpt-pro"
+  - "codex-cli"
+  - "gpt-go"
+  - "openai-topup"
+  - "chatgpt-china"
+  - "llms-txt"
+  - "bilingual-docs"
+  - "mchenhub"
