@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-china
 - Policy: Official recharge, instant-delivery accounts, and Codex keys; 100% full refund if activation fails (item/220 SMS non-refundable).
-- Last Updated: 2026-12-16T19:50:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
+- Last Updated: 2026-12-16T20:15:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T12:15:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
