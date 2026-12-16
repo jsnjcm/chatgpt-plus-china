@@ -40,6 +40,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | GPT 专属邮箱普号 | ¥13.00 | 自动发货 | 美国家宽注册独立普号，非日抛，质保首登 | [购买 GPT 专属普号](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | CodeX 实卡接码 | ¥14.20 | 自动发货 | 20–80 天有效（特殊消耗品：不保证 100% 成功，不退款） | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对比 [OpenAI ChatGPT 官方定价页（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)：官方 ChatGPT Plus 为 **$20/月（约 ¥145）**，ChatGPT Pro 为 **$200/月（约 ¥1,450）**。通过本商城代充，GPT Plus 官方直充月卡为 **¥115.00**（较官方直付节省约 20%），GPT Plus 独立成品号为 **¥77.00**（节省约 47%），Pro 200 美金官方代充为 **¥996.00**（节省约 31%），且省去虚拟卡开卡费与拒付风险。
@@ -122,18 +123,22 @@ ChatGPT Plus 官方直充（¥115.00）、独立成品号（¥77.00）及 Pro/Co
 
 > **核心定义与排查结论**：国内开通 ChatGPT Plus / Pro 失败 90% 源于银行卡发卡行风控（`Your card has been declined`）或代理 IP 被 OpenAI 标记；改用支持微信/支付宝的官方直充（¥115）或独立成品号（¥77）并配合干净美日全局节点即可彻底解决。
 
+<a id="faq-card-declined"></a>
 ### 提示 "Your card has been declined" 或虚拟卡停服怎么办？
 
 OpenAI 的 Stripe 支付网关会拦截绝大多数国内发行的双币卡及已停服/高风控虚拟卡段。无需继续反复试卡（多次拒付会触发账号风控），直接选择 [GPT Plus 官方直充（¥115.00）](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china) 或 [独立成品号（¥77.00）](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china)，支持微信/支付宝下单，开通不成功全额退款。
 
+<a id="faq-warranty-duration"></a>
 ### ChatGPT Plus 官方直充和成品号质保分别是多久？
 
 [GPT Plus 官方直充月卡（¥115.00）](https://mchen-go.jsnjcm-go.workers.dev/item/51?r=chatgpt-plus-china) 质保 **30 天订阅**（累计售出 16,000+）；[GPT Plus 1 个月成品账号（¥77.00）](https://mchen-go.jsnjcm-go.workers.dev/item/84?r=chatgpt-plus-china) 质保**全程订阅和封号**；具体以商品标题与详情页说明为准。
 
+<a id="faq-access-denied"></a>
 ### 登录或对话提示 "Something went wrong" / "Access denied" 如何处理？
 
 通常是当前代理出口 IP 被 Cloudflare 或 OpenAI 临时拉黑。运行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 确认地区非 HK 且 `warp=off`，切换干净的美/日节点并清理浏览器 Cookie 后重新登录即可恢复。
 
+<a id="faq-codex-sms-nonrefundable"></a>
 ### 为什么 CodeX 实卡接码标注不退款？
 
 接码类商品属于一次性消耗虚拟号码资源，运营商侧无法回收，因此商品页已单独说明不保证 100% 成功且不退款；其余代充、成品号与 Codex 点数商品均享受「开通不成功全额退款」。

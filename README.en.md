@@ -40,6 +40,7 @@ All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me 
 | GPT Dedicated Email Starter Account | **¥13.00** | Auto-Delivery | US residential IP registered account (non-disposable); first-login warranty | [Order GPT Dedicated Email Starter Account](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | Codex Physical SIM SMS Verification | **¥14.20** | Auto-Delivery | Valid 20–80 days (consumable item: 100% success not guaranteed, non-refundable) | [Order Codex Physical SIM SMS Verification](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Verified on 2026-12-16 against OpenAI's $20/month (~¥145) Plus and $200/month (~¥1,450) Pro billing, mChen AI Store cuts costs by ~47% on GPT Plus Dedicated Accounts (¥77.00), ~20% on GPT Plus Official Top-Ups (¥115.00, 16,000+ sold), and ~31% on Pro $200 recharges (¥996.00).
@@ -87,14 +88,17 @@ Completing an OpenAI order on mchenhub.me takes three steps verified on 2026-12-
 
 These verified 2026-12-16 answers resolve the top three buyer decisions for OpenAI accounts in China: choosing between ¥77.00 dedicated accounts and ¥115.00 personal top-ups (16,000+ sold), enforcing the 100% failure refund vs. 10% buyer-error boundary, and generating 6-digit 2FA codes.
 
+<a id="faq-77-vs-115"></a>
 ### Should I choose the ¥77.00 Dedicated Account or the ¥115.00 Official Top-Up?
 
 Choose GPT Plus Official Top-Up (¥115.00/mo, 16,000+ sold, 30-day warranty) to keep your existing chat history and save ~20% vs. $20/mo (~¥145). Pick the GPT Plus 1-Month Dedicated Account (¥77.00/mo, saving ~47%) for full-term anti-ban coverage without risking your primary email.
 
+<a id="faq-refund-policy"></a>
 ### What if top-up fails or I order the wrong SKU?
 
 Under policy verified 2026-12-16, platform or channel activation failures receive a 100% full refund with zero fees. Buyer-side SKU mistakes or voluntary cancellations of unused keys deduct a 10% channel fee, while Codex Physical SIM SMS (¥14.20, item/220) is non-refundable.
 
+<a id="faq-2fa-codes"></a>
 ### How do I get 2FA codes for a dedicated account?
 
 Guest buyers retrieve 6-digit TOTP codes using the built-in 2FA Generator at the top of mchenhub.me right after fetching auto-delivered credentials in Order Lookup. Always enter an 11+ character lookup password (such as your phone number) at checkout to prevent automated scraping.
