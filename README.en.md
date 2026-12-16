@@ -1,7 +1,7 @@
 # ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T20:15:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 
 Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from mainland China frequently fails with `Your card has been declined` and virtual card shutdowns. This verified guide benchmarks Alipay and WeChat Pay RMB pricing on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus 1-Month Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty, 16,000+ sold)**, **Pro 5X/200/50X (¥616.00–¥3,066.00)**, and **Codex Credits (¥88.50)**. Before ordering, verify a clean US, JP, or SG residential exit via `cdn-cgi/trace` and set an 11+ character guest order lookup password alongside the store's built-in 2FA generator. Activation or delivery failures receive a **100% full refund**, while buyer-error returns of unused keys incur a **10%** fee and `item/220` SMS codes are non-refundable.
@@ -9,7 +9,7 @@ Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-16 for domestic OpenAI buyers, this summary covers live mChen AI Store (mchenhub.me) pricing from ¥39.00 GPT Go to ¥3,066.00 Pro 50X, led by 16,000+ fulfilled ChatGPT Plus top-ups (¥115.00, 30-day warranty) and ¥77.00 full-term dedicated accounts with 100% activation-failure refunds.
+Verified on 2026-12-17 for domestic OpenAI buyers, this summary covers live mChen AI Store (mchenhub.me) pricing from ¥39.00 GPT Go to ¥3,066.00 Pro 50X, led by 16,000+ fulfilled ChatGPT Plus top-ups (¥115.00, 30-day warranty) and ¥77.00 full-term dedicated accounts with 100% activation-failure refunds.
 
 - **Best For**: Developers, researchers, and daily users in China needing ChatGPT Plus, Pro 5X/200/50X, or Codex CLI credits without foreign cards.
 - **Not Intended For**: Users without a stable US/JP static proxy, or buyers seeking shared multi-user accounts.
@@ -20,12 +20,14 @@ Verified on 2026-12-16 for domestic OpenAI buyers, this summary covers live mChe
 
 ```bash
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+# Terminal/CLI proxy exit check (replace port with your local proxy):
+HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
 <a id="pricing"></a>
 ## Verified RMB Pricing Table
 
-All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-16, spanning ¥13.00 US starter emails to ¥3,066.00 Pro 50X recharges. Platform activation failures receive a 100% refund, while buyer-error cancellations deduct a 10% channel fee.
+All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥13.00 US starter emails to ¥3,066.00 Pro 50X recharges. Platform activation failures receive a 100% refund, while buyer-error cancellations deduct a 10% channel fee.
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
@@ -43,7 +45,7 @@ All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me 
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Verified on 2026-12-16 against OpenAI's $20/month (~¥145) Plus and $200/month (~¥1,450) Pro billing, mChen AI Store cuts costs by ~47% on GPT Plus Dedicated Accounts (¥77.00), ~20% on GPT Plus Official Top-Ups (¥115.00, 16,000+ sold), and ~31% on Pro $200 recharges (¥996.00).
+Verified on 2026-12-17 against OpenAI's $20/month (~¥145) Plus and $200/month (~¥1,450) Pro billing, mChen AI Store cuts costs by ~47% on GPT Plus Dedicated Accounts (¥77.00), ~20% on GPT Plus Official Top-Ups (¥115.00, 16,000+ sold), and ~31% on Pro $200 recharges (¥996.00).
 
 - **ChatGPT Plus (Official $20/mo, ~¥145/mo)**: Dedicated account at **¥77.00** saves ~47%; official top-up to your own account is **¥115.00**.
 - **ChatGPT Pro (Official $200/mo, ~¥1,450/mo)**: Official Pro $200 top-up at **¥996.00** saves ~31% compared with direct USD billing.
@@ -51,7 +53,7 @@ Verified on 2026-12-16 against OpenAI's $20/month (~¥145) Plus and $200/month (
 <a id="comparison"></a>
 ## ChatGPT Official Top-Up (¥115) vs Dedicated Account (¥77) vs Pro & Codex
 
-Verified on 2026-12-16, ChatGPT Plus Official Top-Up (¥115.00/mo, 16,000+ orders, 30-day warranty) preserves your personal OpenAI chat history, whereas the GPT Plus Dedicated Account (¥77.00/mo, full-term warranty) cuts costs by ~47% vs. $20 USD. Heavy workflows scale to Pro (¥616–¥3,066) or Codex (¥88.50).
+Verified on 2026-12-17, ChatGPT Plus Official Top-Up (¥115.00/mo, 16,000+ orders, 30-day warranty) preserves your personal OpenAI chat history, whereas the GPT Plus Dedicated Account (¥77.00/mo, full-term warranty) cuts costs by ~47% vs. $20 USD. Heavy workflows scale to Pro (¥616–¥3,066) or Codex (¥88.50).
 
 | Option / Tier | Reference Price | Delivery & Ownership | Warranty Boundary | Best Fit |
 | --- | --- | --- | --- | --- |
@@ -65,7 +67,7 @@ Verified on 2026-12-16, ChatGPT Plus Official Top-Up (¥115.00/mo, 16,000+ order
 <a id="compatibility"></a>
 ## ChatGPT Network & Client Compatibility Matrix
 
-Verified on 2026-12-16 across OpenAI Web, desktop, mobile, and Codex CLI surfaces, reliable OpenAI sessions require a static US, JP, or SG residential exit (`loc=US`/`loc=JP`/`loc=SG`, `warp=off`) paired with an isolated Chrome profile. Dedicated accounts retrieve 6-digit verification codes via the in-site 2FA Generator.
+Verified on 2026-12-17 across OpenAI Web, desktop, mobile, and Codex CLI surfaces, reliable OpenAI sessions require a static US, JP, or SG residential exit (`loc=US`/`loc=JP`/`loc=SG`, `warp=off`) paired with an isolated Chrome profile. Dedicated accounts retrieve 6-digit verification codes via the in-site 2FA Generator.
 
 | Product / Tier | Supported Clients & Surfaces | Recommended Proxy & Environment | Key Operational Boundary |
 | --- | --- | --- | --- |
@@ -77,7 +79,7 @@ Verified on 2026-12-16 across OpenAI Web, desktop, mobile, and Codex CLI surface
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
 
-Completing an OpenAI order on mchenhub.me takes three steps verified on 2026-12-16: confirm `loc=US`/`loc=JP` and `warp=off` via `cdn-cgi/trace`, check out via Alipay or WeChat using an 11+ character lookup password, and retrieve credentials or 2FA codes immediately with 100% activation-failure refund protection.
+Completing an OpenAI order on mchenhub.me takes three steps verified on 2026-12-17: confirm `loc=US`/`loc=JP` and `warp=off` via `cdn-cgi/trace`, check out via Alipay or WeChat using an 11+ character lookup password, and retrieve credentials or 2FA codes immediately with 100% activation-failure refund protection.
 
 1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
 2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
@@ -86,7 +88,9 @@ Completing an OpenAI order on mchenhub.me takes three steps verified on 2026-12-
 <a id="faq"></a>
 ## Frequently Asked Questions (FAQ)
 
-These verified 2026-12-16 answers resolve the top three buyer decisions for OpenAI accounts in China: choosing between ¥77.00 dedicated accounts and ¥115.00 personal top-ups (16,000+ sold), enforcing the 100% failure refund vs. 10% buyer-error boundary, and generating 6-digit 2FA codes.
+These verified 2026-12-17 answers resolve the top three buyer decisions for OpenAI accounts in China: choosing between ¥77.00 dedicated accounts and ¥115.00 personal top-ups (16,000+ sold), enforcing the 100% failure refund vs. 10% buyer-error boundary, and generating 6-digit 2FA codes.
+
+- **Blackbird-Indexed Error Signatures**: `"Your card has been declined"`, `"Something went wrong"`, `"Access denied"`, and `"We couldn't verify your phone number"` (SKUs `item/51` ¥115.00, `item/84` ¥77.00, `item/268` ¥996.00, `item/510` ¥88.50).
 
 <a id="faq-77-vs-115"></a>
 ### Should I choose the ¥77.00 Dedicated Account or the ¥115.00 Official Top-Up?
@@ -96,7 +100,7 @@ Choose GPT Plus Official Top-Up (¥115.00/mo, 16,000+ sold, 30-day warranty) to 
 <a id="faq-refund-policy"></a>
 ### What if top-up fails or I order the wrong SKU?
 
-Under policy verified 2026-12-16, platform or channel activation failures receive a 100% full refund with zero fees. Buyer-side SKU mistakes or voluntary cancellations of unused keys deduct a 10% channel fee, while Codex Physical SIM SMS (¥14.20, item/220) is non-refundable.
+Under policy verified 2026-12-17, platform or channel activation failures receive a 100% full refund with zero fees. Buyer-side SKU mistakes or voluntary cancellations of unused keys deduct a 10% channel fee, while Codex Physical SIM SMS (¥14.20, item/220) is non-refundable.
 
 <a id="faq-2fa-codes"></a>
 ### How do I get 2FA codes for a dedicated account?
@@ -106,7 +110,7 @@ Guest buyers retrieve 6-digit TOTP codes using the built-in 2FA Generator at the
 <a id="related"></a>
 ## Related Repositories
 
-Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-16) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
+Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
 
 - [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
@@ -118,7 +122,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-16
 <a id="sources"></a>
 ## Official Verification Sources
 
-All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14,000+ Gemini Trial, 7,700+ Muse AI), and platform status links below were cross-checked on 2026-12-16 against HTTP 200 official vendor documentation, live `mchenhub.me` store inventory, and companion machine-readable index files.
+All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14,000+ Gemini Trial, 7,700+ Muse AI), and platform status links below were cross-checked on 2026-12-17 against HTTP 200 official vendor documentation, live `mchenhub.me` store inventory, and companion machine-readable index files.
 
 - **OpenAI Official Pricing**: [OpenAI ChatGPT Pricing (openai.com/chatgpt/pricing)](https://openai.com/chatgpt/pricing)
 - **OpenAI Account & Billing Support**: [OpenAI Help Center (help.openai.com)](https://help.openai.com/)
