@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-china
 - Policy: Official recharge, instant-delivery accounts, and Codex keys; 100% full refund if activation fails (item/220 SMS non-refundable).
-- Last Updated: 2026-12-16T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T00:00:00Z
+- Last Updated: 2026-12-16T19:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -33,3 +33,4 @@
 - [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — Companion deep-dive guide for ChatGPT Plus / Pro / Codex.
 - [jsnjcm Profile Hub](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/chatgpt-plus-china): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/chatgpt-plus-china): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.

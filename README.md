@@ -2,8 +2,8 @@
 
 国内开通 **ChatGPT Plus / ChatGPT Pro / GPT Go / Codex** 常遇海外信用卡拒付（`Your card has been declined`）与虚拟卡停服。本指南汇总 **mChen AI 军火库（mchenhub.me）** 支持微信与支付宝的实时人民币报价：**GPT Go（¥39.00）**、**GPT Plus 1 个月独立成品号（¥77.00，全程质保）**、**GPT Plus 官方直充月卡（¥115.00，质保 30 天、累计售出 16,000+）**、**Pro 5X/200美刀/50X（¥616.00–¥3,066.00）** 与 **Codex 点数（¥88.50）**。下单前建议通过 `cdn-cgi/trace` 确认美国/日本/新加坡住宅代理出口并准备 11 位以上订单查询密码，成品号可配合站内 2FA 生成器秒取验证码。所有官方直充与成品号遵循**开通失败或未发货 100% 全额退款**，买家错拍退未使用卡密扣除 **10%** 通道费（`item/220` 接码类消耗品不退款）。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>
