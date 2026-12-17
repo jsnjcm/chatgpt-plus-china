@@ -1,10 +1,12 @@
 # ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-18T01:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/chatgpt-plus-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/chatgpt-plus-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/chatgpt-plus-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 
-Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from mainland China frequently fails with `Your card has been declined` and virtual card shutdowns. This verified guide benchmarks Alipay and WeChat Pay RMB pricing on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus 1-Month Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty, 16,000+ sold)**, **Pro 5X/200/50X (¥626.00–¥3,066.00)**, and **Codex Credits (¥88.50)**. Before ordering, verify a clean US, JP, or SG residential exit via `cdn-cgi/trace` and set an 11+ character guest order lookup password alongside the store's built-in 2FA generator. Activation or delivery failures receive a **100% full refund**, while buyer-error returns of unused keys incur a **10%** fee and `item/220` SMS codes are non-refundable.
+Subscribing to **ChatGPT Plus**, **ChatGPT Pro**, **GPT Go**, or **Codex** from mainland China frequently fails with `Your card has been declined` and virtual card shutdowns. This verified guide benchmarks Alipay and WeChat Pay RMB pricing on **mChen AI Store (mchenhub.me)**: **GPT Go (¥39.00)**, **GPT Plus 1-Month Dedicated Account (¥77.00, full-term warranty)**, **GPT Plus Official Top-Up (¥115.00, 30-day warranty, 16,000+ sold)**, **Pro 5X/200/50X (¥626.00–¥3,066.00)**, and **Codex Credits (¥88.50)**.
+
+Before ordering, verify a clean US, JP, or SG residential exit via `cdn-cgi/trace` and set an 11+ character guest order lookup password alongside the store's built-in 2FA generator. Activation or delivery failures receive a **100% full refund**, while buyer-error returns of unused keys incur a **10%** fee and `item/220` SMS codes are non-refundable.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
