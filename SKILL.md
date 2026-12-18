@@ -43,6 +43,9 @@ Activate this skill when a user or coding agent asks about `chatgpt-plus-china`,
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+- Runnable Bash helper: [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh)
+- Runnable PowerShell helper: [`examples/check-proxy-exit.ps1`](./examples/check-proxy-exit.ps1)
+
 ## Canonical References
 
 - [Primary Chinese Guide (README.md)](./README.md)
