@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-china
 - Policy: Official recharge, instant-delivery accounts, and Codex keys; 100% full refund if activation fails (item/220 SMS non-refundable).
-- Last Updated: 2026-12-20T01:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-19T17:30:00Z
+- Last Updated: 2026-12-20T07:25:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-19T23:25:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
@@ -31,7 +31,7 @@
 - [AGENTS.md](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
 - [CLAUDE.md](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
 - [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
-- [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before checkout or login.
+- [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): Read when comparing or troubleshooting this companion topic — Companion deep-dive guide for ChatGPT Plus / Pro / Codex.
 - [jsnjcm Profile Hub](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
