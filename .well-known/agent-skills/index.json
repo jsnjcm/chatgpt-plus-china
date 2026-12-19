@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "chatgpt-plus-china",
+      "type": "skill-md",
+      "description": "国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥3,066）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。 Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/chatgpt-plus-china.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md",
+      "digest": "sha256:05ab4fd15ae8ed2bfbd394da86526a05e708646c0deb1ce95973032daedbe192"
+    }
+  ]
+}
