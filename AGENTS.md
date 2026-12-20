@@ -2,7 +2,7 @@
 
 - **Canonical Repository**: `https://github.com/jsnjcm/chatgpt-plus-china`
 - **Official Store Portal**: `https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china` (`mchenhub.me?from=61353`)
-- **Last Verified**: `2026-12-20`
+- **Last Verified**: `2026-12-21`
 
 ## Pricing & Warranty Invariants
 
