@@ -40,6 +40,10 @@
 - **2026-12-13（LLM 上下文与 GEO 事实化）**：在页头与 `llms.txt` 补充 [Gitingest 一键全库上下文](https://gitingest.com/jsnjcm/chatgpt-plus-china) 入口并新增 `.repomixignore` 过滤非文档元数据，便于 AI 编程助手与大模型低噪读取。
 - **2026-12-13**：全面升级 ChatGPT Plus / Pro / Codex 国内代充关键词矩阵与 GEO 结构，同步 `mchenhub.me` 实时价格（Plus 直充 ¥115、成品号 ¥77、Go ¥39、Pro 5X ¥616、Pro 200 刀 ¥996、Codex 点数 ¥88.50），新增 Mermaid 选型流程图、`cdn-cgi/trace` 核验步骤、兼容性矩阵与完整 AI 索引文件（`llms.txt` / `llms-full.txt` / `AGENTS.md` / `CITATION.cff`）。
 
+## 2026-12-21 (Google AI Mode Digest Tuning)
+
+- **docs(seo)**: Tuned `README.en.md` core digest length into the 800–1,500 word Google AI Mode sweet spot with a 40–110 word Answer Capsule inside the top 30%, linking deep matrices to [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md), and refreshed `README.md`, `llms.txt`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:35:00+08:00`).
+
 ## 2026-12-21
 
 - **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/chatgpt-plus-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
