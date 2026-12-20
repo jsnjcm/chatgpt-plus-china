@@ -39,3 +39,7 @@
 - **2026-12-14（Perplexity Answer Capsule 段落耦合优化）**：为 `README.md` 与 `llms-full.txt` 所有内容级 `##` / `###` 标题补齐自包含、实体显式且回显检索词的 Answer Capsule 首段摘要，消除标题直连列表或表格造成的 RAG 分块断层。
 - **2026-12-13（LLM 上下文与 GEO 事实化）**：在页头与 `llms.txt` 补充 [Gitingest 一键全库上下文](https://gitingest.com/jsnjcm/chatgpt-plus-china) 入口并新增 `.repomixignore` 过滤非文档元数据，便于 AI 编程助手与大模型低噪读取。
 - **2026-12-13**：全面升级 ChatGPT Plus / Pro / Codex 国内代充关键词矩阵与 GEO 结构，同步 `mchenhub.me` 实时价格（Plus 直充 ¥115、成品号 ¥77、Go ¥39、Pro 5X ¥616、Pro 200 刀 ¥996、Codex 点数 ¥88.50），新增 Mermaid 选型流程图、`cdn-cgi/trace` 核验步骤、兼容性矩阵与完整 AI 索引文件（`llms.txt` / `llms-full.txt` / `AGENTS.md` / `CITATION.cff`）。
+
+## 2026-12-21
+
+- **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/chatgpt-plus-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
