@@ -13,7 +13,7 @@
    - ChatGPT 年付 Plus 官方代充 (`item/269`): `¥1236.00`
    - ChatGPT Pro 5X 100 美刀 (`item/267`): `¥626.00`
    - ChatGPT Pro 200 美刀 (`item/268`): `¥996.00`
-   - ChatGPT Pro 50X 500 美刀 (`item/348`): `¥3066.00`
+   - ChatGPT Pro 50X 500 美刀 (`item/348`): `¥2986.00`
    - ChatGPT Codex 点数充值 (`item/510`): `¥88.50`
    - GPT 专属邮箱普号 (`item/213`): `¥13.00`
    - CodeX 实卡接码 (`item/220`): `¥14.20` (non-refundable consumable)

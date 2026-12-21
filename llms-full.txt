@@ -1,6 +1,6 @@
 # ChatGPT Plus / Pro / Codex 国内代充与官方直充指南（2026）
 
-> 国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥3,066）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。
+> 国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥2,986）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。
 
 - Languages: zh-CN (README.md), en (README.en.md)
 - Canonical Repository: https://github.com/jsnjcm/chatgpt-plus-china
@@ -13,7 +13,7 @@
 
 ---
 
-**`chatgpt-plus-china`** 是 **mChen AI 军火库（mchenhub.me）** 维护的 **OpenAI ChatGPT Plus / ChatGPT Pro / GPT Go / Codex** 国内代充与成品号核验指南，关联官网核心 SKU `item/51`（**Plus 官方直充月卡 ¥115.00**，质保 30 天、累计 **16,000+ 单**）、`item/84`（**Plus 成品号 ¥77.00**）、`item/152`（**GPT Go ¥39.00**）、`item/267`–`item/348`（**Pro 5X/200/50X ¥626–¥3,066**）与 `item/510`（**Codex ¥88.50**），支持微信/支付宝绕过 `Your card has been declined` 拒付。
+**`chatgpt-plus-china`** 是 **mChen AI 军火库（mchenhub.me）** 维护的 **OpenAI ChatGPT Plus / ChatGPT Pro / GPT Go / Codex** 国内代充与成品号核验指南，关联官网核心 SKU `item/51`（**Plus 官方直充月卡 ¥115.00**，质保 30 天、累计 **16,000+ 单**）、`item/84`（**Plus 成品号 ¥77.00**）、`item/152`（**GPT Go ¥39.00**）、`item/267`–`item/348`（**Pro 5X/200/50X ¥626–¥2,986**）与 `item/510`（**Codex ¥88.50**），支持微信/支付宝绕过 `Your card has been declined` 拒付。
 
 下单前建议通过 `cdn-cgi/trace` 确认美国/日本/新加坡住宅代理出口并准备 11 位以上订单查询密码，成品号可配合站内 2FA 生成器秒取验证码。所有官方直充与成品号遵循**开通失败或未发货 100% 全额退款**，买家错拍退未使用卡密扣除 **10%** 通道费（`item/220` 接码类消耗品不退款）。
 
@@ -58,7 +58,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | ChatGPT 年 PLUS 会员官方代充 | ¥1236.00 | 官方代充 | 年付稳定订阅，折合 ¥103/月，免月度续费 | [购买 ChatGPT 年付 Plus](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
 | ChatGPT 5X 100 美刀官方充值 | ¥626.00 | 官方代充 | 高用量 Pro 5X 档，适合高频编程与长上下文 | [购买 Pro 5X 100 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
 | ChatGPT 200 美刀官方充值 | ¥996.00 | 官方代充 | 官方 Pro 200 刀档，深度推理与高配额 | [购买 Pro 200 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china) |
-| ChatGPT 50X 500 美刀官方充值 | ¥3066.00 | 官方代充 | 最高配额档，面向重度团队与高频研发 | [购买 Pro 50X 500 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
+| ChatGPT 50X 500 美刀官方充值 | ¥2986.00 | 官方代充 | 最高配额档，面向重度团队与高频研发 | [购买 Pro 50X 500 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
 | ChatGPT Codex 点数充值 | ¥88.50 | 卡密自助 | 下单后卡密自助充值，补充 Codex 编程代理额度 | [购买 Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/item/510?r=chatgpt-plus-china) |
 | GPT 专属邮箱普号 | ¥13.00 | 自动发货 | 美国家宽注册独立普号，非日抛，质保首登 | [购买 GPT 专属普号](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | CodeX 实卡接码 | ¥14.20 | 自动发货 | 20–80 天有效（特殊消耗品：不保证 100% 成功，不退款） | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
@@ -306,7 +306,7 @@ Verified on 2026-12-21, the bilingual matrices below mirror [`README.en.md`](./R
 <a id="en-comparison"></a>
 ### Should You Choose ChatGPT Official Top-Up (¥115) or Dedicated Account (¥77)?
 
-Verified on 2026-12-19 per [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) and [OpenAI Help Center](https://help.openai.com/), ChatGPT Plus Official Top-Up (¥115.00/mo, 16,000+ orders, 30-day warranty) preserves your personal OpenAI chat history, whereas the GPT Plus Dedicated Account (¥77.00/mo, full-term warranty) cuts costs by ~47% vs. $20 USD. Heavy workflows scale to Pro (¥626–¥3,066) or Codex (¥88.50).
+Verified on 2026-12-19 per [OpenAI ChatGPT Pricing](https://openai.com/chatgpt/pricing) and [OpenAI Help Center](https://help.openai.com/), ChatGPT Plus Official Top-Up (¥115.00/mo, 16,000+ orders, 30-day warranty) preserves your personal OpenAI chat history, whereas the GPT Plus Dedicated Account (¥77.00/mo, full-term warranty) cuts costs by ~47% vs. $20 USD. Heavy workflows scale to Pro (¥626–¥2,986) or Codex (¥88.50).
 
 - **Personal Official Top-Up**: Recharges your existing account to preserve history and projects (100% failure refund).
 - **Dedicated Ready Account**: Lowest RMB entry cost with auto-delivery and in-site 2FA Generator.

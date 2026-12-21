@@ -1,6 +1,6 @@
 ---
 name: chatgpt-plus-china
-description: "国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥3,066）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。"
+description: "国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥2,986）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。"
 license: CC-BY-4.0
 metadata:
   canonical_repo: https://github.com/jsnjcm/chatgpt-plus-china
@@ -23,7 +23,7 @@ Activate this skill when a user or coding agent asks about `chatgpt-plus-china`,
    - ChatGPT 年付 Plus 官方代充 (`item/269`): `¥1236.00`
    - ChatGPT Pro 5X 100 美刀 (`item/267`): `¥626.00`
    - ChatGPT Pro 200 美刀 (`item/268`): `¥996.00`
-   - ChatGPT Pro 50X 500 美刀 (`item/348`): `¥3066.00`
+   - ChatGPT Pro 50X 500 美刀 (`item/348`): `¥2986.00`
    - ChatGPT Codex 点数充值 (`item/510`): `¥88.50`
    - GPT 专属邮箱普号 (`item/213`): `¥13.00`
    - CodeX 实卡接码 (`item/220`): `¥14.20` (non-refundable consumable)

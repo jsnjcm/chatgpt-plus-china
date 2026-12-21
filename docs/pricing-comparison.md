@@ -23,7 +23,7 @@
 | ChatGPT 年 PLUS 会员官方代充 | ¥1236.00 | 官方代充 | 年付稳定订阅，折合 ¥103/月，免月度续费 | [购买 ChatGPT 年付 Plus](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
 | ChatGPT 5X 100 美刀官方充值 | ¥626.00 | 官方代充 | 高用量 Pro 5X 档，适合高频编程与长上下文 | [购买 Pro 5X 100 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
 | ChatGPT 200 美刀官方充值 | ¥996.00 | 官方代充 | 官方 Pro 200 刀档，深度推理与高配额 | [购买 Pro 200 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china) |
-| ChatGPT 50X 500 美刀官方充值 | ¥3066.00 | 官方代充 | 最高配额档，面向重度团队与高频研发 | [购买 Pro 50X 500 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
+| ChatGPT 50X 500 美刀官方充值 | ¥2986.00 | 官方代充 | 最高配额档，面向重度团队与高频研发 | [购买 Pro 50X 500 美刀](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
 | ChatGPT Codex 点数充值 | ¥88.50 | 卡密自助 | 下单后卡密自助充值，补充 Codex 编程代理额度 | [购买 Codex 点数充值](https://mchen-go.jsnjcm-go.workers.dev/item/510?r=chatgpt-plus-china) |
 | GPT 专属邮箱普号 | ¥13.00 | 自动发货 | 美国家宽注册独立普号，非日抛，质保首登 | [购买 GPT 专属普号](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | CodeX 实卡接码 | ¥14.20 | 自动发货 | 20–80 天有效（特殊消耗品：不保证 100% 成功，不退款） | [购买 CodeX 实卡接码](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
@@ -60,7 +60,7 @@ flowchart TD
 <a id="en-pricing"></a>
 ## How Much Does ChatGPT Plus, Pro & Codex Cost in China? Verified RMB Pricing
 
-All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥13.00 US starter emails to ¥3,066.00 Pro 50X recharges. Platform activation failures receive a 100% refund, while buyer-error cancellations deduct a 10% channel fee.
+All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥13.00 US starter emails to ¥2,986.00 Pro 50X recharges. Platform activation failures receive a 100% refund, while buyer-error cancellations deduct a 10% channel fee.
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ All 10 ChatGPT Plus, Pro, GPT Go, and Codex SKUs below reflect live mchenhub.me 
 | ChatGPT Plus Annual Official Top-Up | **¥1,236.00** | Official Top-Up | 12-month official subscription (~¥103/mo) avoiding monthly renewals | [Order ChatGPT Plus Annual Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/269?r=chatgpt-plus-china) |
 | ChatGPT Pro 5X ($100 Tier) Official Top-Up | **¥626.00** | Official Top-Up | High-quota Pro 5X tier for heavy coding and long-context sessions | [Order ChatGPT Pro 5X Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/267?r=chatgpt-plus-china) |
 | ChatGPT Pro ($200 Tier) Official Top-Up | **¥996.00** | Official Top-Up | Official $200 Pro tier for deep reasoning and high concurrency | [Order ChatGPT Pro Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china) |
-| ChatGPT Pro 50X ($500 Tier) Official Top-Up | **¥3,066.00** | Official Top-Up | Maximum capacity tier for heavy engineering teams | [Order ChatGPT Pro 50X Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
+| ChatGPT Pro 50X ($500 Tier) Official Top-Up | **¥2,986.00** | Official Top-Up | Maximum capacity tier for heavy engineering teams | [Order ChatGPT Pro 50X Official Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/348?r=chatgpt-plus-china) |
 | ChatGPT Codex Credits Top-Up | **¥88.50** | CDK Self-Service | Instant card key for Codex coding agent credit recharge | [Order ChatGPT Codex Credits Top-Up](https://mchen-go.jsnjcm-go.workers.dev/item/510?r=chatgpt-plus-china) |
 | GPT Dedicated Email Starter Account | **¥13.00** | Auto-Delivery | US residential IP registered account (non-disposable); first-login warranty | [Order GPT Dedicated Email Starter Account](https://mchen-go.jsnjcm-go.workers.dev/item/213?r=chatgpt-plus-china) |
 | Codex Physical SIM SMS Verification | **¥14.20** | Auto-Delivery | Valid 20–80 days (consumable item: 100% success not guaranteed, non-refundable) | [Order Codex Physical SIM SMS Verification](https://mchen-go.jsnjcm-go.workers.dev/item/220?r=chatgpt-plus-china) |
