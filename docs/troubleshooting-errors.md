@@ -1,12 +1,12 @@
 # ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`chatgpt-plus-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: ChatGPT Plus / Pro / Codex China Recharge & Account Guide (2026) Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 Lock a clean static overseas residential IP (no CN/HK/MO/RU) with `warp=off` and an isolated browser profile.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，国内开通 ChatGPT Plus / Pro 失败 90% 源于银行卡发卡行风控（`Your card has been declined`）或代理 IP 被 OpenAI 标记；改用支持微信/支付宝的官方直充（¥115）或独立成品号（¥77）并配合干净美日全局节点即可彻底解决。
 
@@ -76,7 +76,7 @@ ChatGPT Plus 官方直充（¥115.00）、独立成品号（¥77.00）及 Pro/Co
 - **防风控建议**：保持 IP 固定与全局代理、一号一环境、收到后立即核验，在质保期内遇异常第一时间联系在线客服。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 These verified 2026-12-17 answers resolve the top three buyer decisions for OpenAI accounts in China: choosing between ¥77.00 dedicated accounts and ¥115.00 personal top-ups (16,000+ sold), enforcing the 100% failure refund vs. 10% buyer-error boundary, and generating 6-digit 2FA codes.
 
