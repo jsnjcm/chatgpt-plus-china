@@ -4,9 +4,11 @@
     {
       "name": "chatgpt-plus-china",
       "type": "skill-md",
-      "description": "国内开通 ChatGPT Plus/Pro（5X/200/50X）、GPT Go 与 Codex 点数的实测 RMB 报价（¥39–¥2,986）与防风控指南，支持微信/支付宝，开通失败 100% 全额退款。 Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/chatgpt-plus-china.",
+      "description": "ChatGPT Plus (¥77/¥115), GO (¥39), Pro (¥626–¥2,986) & Codex (¥88.50) via mchenhub.me. Load SKILL.md for RMB pricing, proxy & 2FA rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md",
-      "digest": "sha256:c6e3fb521965f83a4169b72f7b9261f50ca592e22cebd6ab64ef4f874c12d0de"
+      "digest": "sha256:c6e3fb521965f83a4169b72f7b9261f50ca592e22cebd6ab64ef4f874c12d0de",
+      "uri": "skill://chatgpt-plus-china/SKILL.md",
+      "summary_approx_tokens": 36
     }
   ]
 }

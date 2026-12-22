@@ -4,10 +4,10 @@
 
 - Languages: zh-CN (README.md), en (README.en.md)
 - Policy: Official recharge, instant-delivery accounts, and Codex keys; 100% full refund if activation fails (item/220 SMS non-refundable).
-- Last Updated: 2026-12-22T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
+- Last Updated: 2026-12-22T20:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
@@ -27,10 +27,13 @@
 - [ChatGPT Pro 200 美刀官方充值 (¥996.00)](https://mchen-go.jsnjcm-go.workers.dev/item/268?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Official $200 Pro tier.
 - [ChatGPT Codex 点数充值 (¥88.50)](https://mchen-go.jsnjcm-go.workers.dev/item/510?r=chatgpt-plus-china): Use when checking live stock or ordering this exact SKU — Self-service key for Codex coding agent credits.
 
+## Skills
+
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md): SEP-2640 progressive playbook (~36-token summary in `.well-known/agent-skills/index.json`); load on demand for verified RMB pricing, refund rules, and `cdn-cgi/trace` proxy checks.
+
 ## Optional
 
 - [AGENTS.md](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
-- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [jsnjcm Profile Hub](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
