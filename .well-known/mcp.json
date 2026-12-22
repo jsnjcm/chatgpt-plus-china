@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/chatgpt-plus-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) verified RMB pricing and anti-ban setup guide for ChatGPT Plus (¥77.00 dedicated account, ¥115.00 official top-up, ¥1,236.00 annual), GPT Go (¥39.00), ChatGPT Pro 5X/200/50X (¥616–¥2,986), and Codex Credits (¥88.50) via mchenhub.me, backed by 100% full refund on activation failure.",
   "url": "https://gitmcp.io/jsnjcm/chatgpt-plus-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 10084,
-        "approx_tokens": 2521
+        "bytes": 10713,
+        "approx_tokens": 2679
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 8671,
-        "approx_tokens": 2168
+        "bytes": 10183,
+        "approx_tokens": 2546
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 31179,
-        "approx_tokens": 7795
+        "bytes": 31533,
+        "approx_tokens": 7884
       },
       {
         "path": "llms-full.txt",
