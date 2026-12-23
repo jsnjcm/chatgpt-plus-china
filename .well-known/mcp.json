@@ -67,20 +67,20 @@
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 10183,
-        "approx_tokens": 2546
+        "bytes": 10198,
+        "approx_tokens": 2550
       },
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18925,
-        "approx_tokens": 4732
+        "bytes": 18964,
+        "approx_tokens": 4741
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 32065,
-        "approx_tokens": 8017
+        "bytes": 32215,
+        "approx_tokens": 8054
       },
       {
         "path": "llms-full.txt",
