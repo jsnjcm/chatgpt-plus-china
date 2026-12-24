@@ -83,7 +83,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - [30 秒速览（TL;DR）与适用边界](#tldr)
 - [ChatGPT Plus、Pro 与 Codex 国内怎么买？在售套餐价格表（Pricing）](#pricing)
-- [原账号直充 vs 独立成品号怎么选？（Comparison）](#selection)
+- [原账号直充 vs 独立成品号怎么选？（Comparison）](#comparison)
 - [国内怎么充值 ChatGPT Plus 与获取 2FA 验证码？标准操作步骤（Quick Start & HowTo）](#howto)
 - [ChatGPT Plus / Pro / Codex 支持哪些客户端与网络环境？兼容矩阵（Compatibility）](#compatibility)
 - [开通不成功怎么退款？售后与退款说明（Refund & Warranty）](#refund)
@@ -99,7 +99,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 [![mChen AI 军火库官方商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 [![开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=chatgpt-plus-china)
 
-<a id="selection"></a>
+<a id="comparison"></a>
 ## 原账号直充 vs 独立成品号怎么选？（Comparison）
 
 据 [OpenAI 官方定价与账单政策（openai.com/chatgpt/pricing）](https://openai.com/chatgpt/pricing)，国内开通 **ChatGPT Plus** 可在 **官方直充月卡（¥115.00，保留原号记录、质保 30 天）** 与 **1 个月独立成品号（¥77.00，自动发货、质保全程订阅和封号）** 间按需选择；以下决策流按预算与并发强度快速定档：
