@@ -18,9 +18,9 @@ Activate this skill when a user or coding agent asks about `chatgpt-plus-china`,
 
 1. **Verified RMB Prices (2026-12-18)**:
    - GPT Plus 官方直充月卡 (`item/51`): `¥115.00` (30-day warranty, 16,000+ sold)
-   - GPT Plus 1 个月成品账号 (`item/84`): `¥77.00` (instant delivery, full-term subscription & ban warranty)
+   - GPT Plus 1 个月成品账号 (`item/84`): `¥76.00` (instant delivery, full-term subscription & ban warranty)
    - GPT Go 官方直充月卡 (`item/152`): `¥39.00`
-   - ChatGPT 年付 Plus 官方代充 (`item/269`): `¥1236.00`
+   - ChatGPT 年付 Plus 官方代充 (`item/269`): `¥1296.00`
    - ChatGPT Pro 5X 100 美刀 (`item/267`): `¥626.00`
    - ChatGPT Pro 200 美刀 (`item/268`): `¥996.00`
    - ChatGPT Pro 50X 500 美刀 (`item/348`): `¥2986.00`
