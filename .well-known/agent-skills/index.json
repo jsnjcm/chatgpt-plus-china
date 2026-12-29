@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "ChatGPT Plus (¥77/¥115), GO (¥39), Pro (¥626–¥2,986) & Codex (¥88.50) via mchenhub.me. Load SKILL.md for RMB pricing, proxy & 2FA rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/chatgpt-plus-china/main/SKILL.md",
-      "digest": "sha256:c6e3fb521965f83a4169b72f7b9261f50ca592e22cebd6ab64ef4f874c12d0de",
+      "digest": "sha256:2ce8b38f1b33fcd86df8c1cac9483d0a043449d32545032823df407b75e96960",
       "uri": "skill://chatgpt-plus-china/SKILL.md",
       "summary_approx_tokens": 36
     }
